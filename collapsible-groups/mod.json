@@ -1,0 +1,61 @@
+{
+  "apexMod": 2,
+  "minEngine": "0.1.0",
+  "madeWith": "0.3.0-rc.23",
+  "id": "collapsible-groups",
+  "title": "Collapse and expand Homer service groups, remembered per group",
+  "author": "ModJolt",
+  "app": "homer-dashboard/homer",
+  "upstream": "https://github.com/homer-dashboard/homer.git",
+  "base": {
+    "ref": "v26.12.1",
+    "sha": "2928bdf706d52d85936cb3296cfeff15bb0802d1"
+  },
+  "requires": [],
+  "checks": [
+    {
+      "name": "groups-collapse",
+      "run": "node \"$MODJOLT_CHECKS/groups.mjs\" collapse"
+    },
+    {
+      "name": "stock-look-unchanged",
+      "run": "node \"$MODJOLT_CHECKS/groups.mjs\" unchanged"
+    }
+  ],
+  "files": [
+    ".schema/config-schema.json",
+    "docs/configuration.md",
+    "src/App.vue",
+    "src/assets/components/base.scss",
+    "src/components/GroupHeader.vue",
+    "src/components/ServiceGroup.vue"
+  ],
+  "guards": [
+    "stock-look-unchanged"
+  ],
+  "evidence": {
+    "state": "verified",
+    "proven": [
+      "groups-collapse"
+    ],
+    "guards": [
+      "stock-look-unchanged"
+    ],
+    "on": {
+      "version": "v26.12.1",
+      "commit": "2928bdf706d52d85936cb3296cfeff15bb0802d1",
+      "os": "darwin-arm64",
+      "node": "22.22.1",
+      "date": "2026-12-12"
+    }
+  },
+  "setup": {
+    "install": "corepack pnpm install --frozen-lockfile",
+    "hints": [
+      "package.json has a build script (vite build). If the app must be built before it runs: modjolt config build \"npm run build\""
+    ],
+    "build": "mkdir -p dist && node_modules/.bin/vite build --outDir \"$MODJOLT_BUILD/app\" --emptyOutDir",
+    "run": "cd {copy} && node_modules/.bin/vite --host 127.0.0.1 --port 5193 --strictPort"
+  },
+  "hash": "063f3cbc61c7536c1ba4280819b06aff7d54ee3161be6d5e892f8a1452539025"
+}

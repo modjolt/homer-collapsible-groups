@@ -1,0 +1,2526 @@
+{
+ "columns/default/light": {
+  "app": "theme-default page-default fa-width-auto light",
+  "text": "Media Plex Plex service #app Jellyfin Jellyfin service #app Sonarr Sonarr service #app Network Router Router service #app Pi-hole Pi-hole service #app Tools Gitea Gitea service #app Drone Drone service #app Wiki Wiki service #app Notes Notes service #app Admin Backups Backups service #app Logs Logs service #app Status page Status page service #app",
+  "services": 12,
+  "headings": [
+   "Media",
+   "Network",
+   "Tools",
+   "Admin"
+  ],
+  "groups": [
+   {
+    "name": "Media",
+    "title": [
+     76,
+     190.38,
+     359.98,
+     43.19
+    ],
+    "services": [
+     [
+      76,
+      241.56,
+      359.98,
+      85
+     ],
+     [
+      76,
+      326.56,
+      359.98,
+      85
+     ],
+     [
+      76,
+      411.56,
+      359.98,
+      85
+     ]
+    ],
+    "box": [
+     76,
+     190.38,
+     435.98,
+     496.56
+    ],
+    "container": [
+     64,
+     159.19,
+     383.98,
+     451.19
+    ]
+   },
+   {
+    "name": "Network",
+    "title": [
+     459.98,
+     190.38,
+     359.98,
+     43.19
+    ],
+    "services": [
+     [
+      459.98,
+      241.56,
+      359.98,
+      85
+     ],
+     [
+      459.98,
+      326.56,
+      359.98,
+      85
+     ]
+    ],
+    "box": [
+     459.98,
+     190.38,
+     819.97,
+     411.56
+    ],
+    "container": [
+     447.98,
+     159.19,
+     383.98,
+     451.19
+    ]
+   },
+   {
+    "name": "Tools",
+    "title": [
+     843.97,
+     190.38,
+     359.98,
+     60
+    ],
+    "services": [
+     [
+      843.97,
+      258.38,
+      359.98,
+      85
+     ],
+     [
+      843.97,
+      343.38,
+      359.98,
+      85
+     ],
+     [
+      843.97,
+      428.38,
+      359.98,
+      85
+     ],
+     [
+      843.97,
+      513.38,
+      359.98,
+      85
+     ]
+    ],
+    "box": [
+     843.97,
+     190.38,
+     1203.95,
+     598.38
+    ],
+    "container": [
+     831.97,
+     159.19,
+     383.98,
+     451.19
+    ]
+   },
+   {
+    "name": "Admin",
+    "title": [
+     76,
+     641.56,
+     359.98,
+     43.19
+    ],
+    "services": [
+     [
+      76,
+      692.75,
+      359.98,
+      85
+     ],
+     [
+      76,
+      777.75,
+      359.98,
+      85
+     ]
+    ],
+    "box": [
+     76,
+     641.56,
+     435.98,
+     862.75
+    ],
+    "container": [
+     64,
+     610.38,
+     383.98,
+     264.38
+    ]
+   },
+   {
+    "name": null,
+    "title": null,
+    "services": [
+     [
+      459.98,
+      622.38,
+      359.98,
+      85
+     ]
+    ],
+    "box": [
+     459.98,
+     622.38,
+     819.97,
+     707.38
+    ],
+    "container": null
+   }
+  ],
+  "main": [
+   0,
+   152,
+   1280,
+   769.94
+  ],
+  "page": [
+   1280,
+   922
+  ]
+ },
+ "columns/search \"o\"": {
+  "app": "theme-default page-default fa-width-auto light",
+  "text": "o Sonarr Sonarr service #app Router Router service #app Pi-hole Pi-hole service #app Drone Drone service #app Notes Notes service #app Logs Logs service #app",
+  "services": 6,
+  "headings": [
+   "o"
+  ],
+  "groups": [
+   {
+    "name": "Media",
+    "title": null,
+    "services": [
+     null,
+     null,
+     [
+      64,
+      229.56,
+      383.98,
+      109
+     ]
+    ],
+    "box": [
+     64,
+     229.56,
+     447.98,
+     338.56
+    ],
+    "container": null
+   },
+   {
+    "name": "Network",
+    "title": null,
+    "services": [
+     [
+      447.98,
+      229.56,
+      383.98,
+      109
+     ],
+     [
+      831.97,
+      229.56,
+      383.98,
+      109
+     ]
+    ],
+    "box": [
+     447.98,
+     229.56,
+     1215.95,
+     338.56
+    ],
+    "container": null
+   },
+   {
+    "name": "Tools",
+    "title": null,
+    "services": [
+     null,
+     [
+      64,
+      338.56,
+      383.98,
+      109
+     ],
+     null,
+     [
+      447.98,
+      338.56,
+      383.98,
+      109
+     ]
+    ],
+    "box": [
+     64,
+     338.56,
+     831.97,
+     447.56
+    ],
+    "container": null
+   },
+   {
+    "name": "Admin",
+    "title": null,
+    "services": [
+     null,
+     [
+      831.97,
+      338.56,
+      383.98,
+      109
+     ]
+    ],
+    "box": [
+     831.97,
+     338.56,
+     1215.95,
+     447.56
+    ],
+    "container": null
+   },
+   {
+    "name": null,
+    "title": null,
+    "services": [
+     null
+    ],
+    "box": null,
+    "container": null
+   }
+  ],
+  "main": [
+   0,
+   152,
+   1280,
+   342.75
+  ],
+  "page": [
+   1280,
+   900
+  ]
+ },
+ "columns/default/dark": {
+  "app": "theme-default page-default fa-width-auto dark",
+  "text": "Media Plex Plex service #app Jellyfin Jellyfin service #app Sonarr Sonarr service #app Network Router Router service #app Pi-hole Pi-hole service #app Tools Gitea Gitea service #app Drone Drone service #app Wiki Wiki service #app Notes Notes service #app Admin Backups Backups service #app Logs Logs service #app Status page Status page service #app",
+  "services": 12,
+  "headings": [
+   "Media",
+   "Network",
+   "Tools",
+   "Admin"
+  ],
+  "groups": [
+   {
+    "name": "Media",
+    "title": [
+     76,
+     190.38,
+     359.98,
+     43.19
+    ],
+    "services": [
+     [
+      76,
+      241.56,
+      359.98,
+      85
+     ],
+     [
+      76,
+      326.56,
+      359.98,
+      85
+     ],
+     [
+      76,
+      411.56,
+      359.98,
+      85
+     ]
+    ],
+    "box": [
+     76,
+     190.38,
+     435.98,
+     496.56
+    ],
+    "container": [
+     64,
+     159.19,
+     383.98,
+     451.19
+    ]
+   },
+   {
+    "name": "Network",
+    "title": [
+     459.98,
+     190.38,
+     359.98,
+     43.19
+    ],
+    "services": [
+     [
+      459.98,
+      241.56,
+      359.98,
+      85
+     ],
+     [
+      459.98,
+      326.56,
+      359.98,
+      85
+     ]
+    ],
+    "box": [
+     459.98,
+     190.38,
+     819.97,
+     411.56
+    ],
+    "container": [
+     447.98,
+     159.19,
+     383.98,
+     451.19
+    ]
+   },
+   {
+    "name": "Tools",
+    "title": [
+     843.97,
+     190.38,
+     359.98,
+     60
+    ],
+    "services": [
+     [
+      843.97,
+      258.38,
+      359.98,
+      85
+     ],
+     [
+      843.97,
+      343.38,
+      359.98,
+      85
+     ],
+     [
+      843.97,
+      428.38,
+      359.98,
+      85
+     ],
+     [
+      843.97,
+      513.38,
+      359.98,
+      85
+     ]
+    ],
+    "box": [
+     843.97,
+     190.38,
+     1203.95,
+     598.38
+    ],
+    "container": [
+     831.97,
+     159.19,
+     383.98,
+     451.19
+    ]
+   },
+   {
+    "name": "Admin",
+    "title": [
+     76,
+     641.56,
+     359.98,
+     43.19
+    ],
+    "services": [
+     [
+      76,
+      692.75,
+      359.98,
+      85
+     ],
+     [
+      76,
+      777.75,
+      359.98,
+      85
+     ]
+    ],
+    "box": [
+     76,
+     641.56,
+     435.98,
+     862.75
+    ],
+    "container": [
+     64,
+     610.38,
+     383.98,
+     264.38
+    ]
+   },
+   {
+    "name": null,
+    "title": null,
+    "services": [
+     [
+      459.98,
+      622.38,
+      359.98,
+      85
+     ]
+    ],
+    "box": [
+     459.98,
+     622.38,
+     819.97,
+     707.38
+    ],
+    "container": null
+   }
+  ],
+  "main": [
+   0,
+   152,
+   1280,
+   769.94
+  ],
+  "page": [
+   1280,
+   922
+  ]
+ },
+ "columns/walkxcode/light": {
+  "app": "theme-walkxcode page-default fa-width-auto light",
+  "text": "Media Plex Plex service #app Jellyfin Jellyfin service #app Sonarr Sonarr service #app Network Router Router service #app Pi-hole Pi-hole service #app Tools Gitea Gitea service #app Drone Drone service #app Wiki Wiki service #app Notes Notes service #app Admin Backups Backups service #app Logs Logs service #app Status page Status page service #app",
+  "services": 12,
+  "headings": [
+   "Media",
+   "Network",
+   "Tools",
+   "Admin"
+  ],
+  "groups": [
+   {
+    "name": "Media",
+    "title": [
+     76,
+     190.38,
+     359.98,
+     43.19
+    ],
+    "services": [
+     [
+      76,
+      241.56,
+      359.98,
+      85
+     ],
+     [
+      76,
+      326.56,
+      359.98,
+      85
+     ],
+     [
+      76,
+      411.56,
+      359.98,
+      85
+     ]
+    ],
+    "box": [
+     76,
+     190.38,
+     435.98,
+     496.56
+    ],
+    "container": [
+     64,
+     159.19,
+     383.98,
+     451.19
+    ]
+   },
+   {
+    "name": "Network",
+    "title": [
+     459.98,
+     190.38,
+     359.98,
+     43.19
+    ],
+    "services": [
+     [
+      459.98,
+      241.56,
+      359.98,
+      85
+     ],
+     [
+      459.98,
+      326.56,
+      359.98,
+      85
+     ]
+    ],
+    "box": [
+     459.98,
+     190.38,
+     819.97,
+     411.56
+    ],
+    "container": [
+     447.98,
+     159.19,
+     383.98,
+     451.19
+    ]
+   },
+   {
+    "name": "Tools",
+    "title": [
+     843.97,
+     190.38,
+     359.98,
+     60
+    ],
+    "services": [
+     [
+      843.97,
+      258.38,
+      359.98,
+      85
+     ],
+     [
+      843.97,
+      343.38,
+      359.98,
+      85
+     ],
+     [
+      843.97,
+      428.38,
+      359.98,
+      85
+     ],
+     [
+      843.97,
+      513.38,
+      359.98,
+      85
+     ]
+    ],
+    "box": [
+     843.97,
+     190.38,
+     1203.95,
+     598.38
+    ],
+    "container": [
+     831.97,
+     159.19,
+     383.98,
+     451.19
+    ]
+   },
+   {
+    "name": "Admin",
+    "title": [
+     76,
+     641.56,
+     359.98,
+     43.19
+    ],
+    "services": [
+     [
+      76,
+      692.75,
+      359.98,
+      85
+     ],
+     [
+      76,
+      777.75,
+      359.98,
+      85
+     ]
+    ],
+    "box": [
+     76,
+     641.56,
+     435.98,
+     862.75
+    ],
+    "container": [
+     64,
+     610.38,
+     383.98,
+     264.38
+    ]
+   },
+   {
+    "name": null,
+    "title": null,
+    "services": [
+     [
+      459.98,
+      622.38,
+      359.98,
+      85
+     ]
+    ],
+    "box": [
+     459.98,
+     622.38,
+     819.97,
+     707.38
+    ],
+    "container": null
+   }
+  ],
+  "main": [
+   0,
+   152,
+   1280,
+   769.94
+  ],
+  "page": [
+   1280,
+   922
+  ]
+ },
+ "columns/walkxcode/dark": {
+  "app": "theme-walkxcode page-default fa-width-auto dark",
+  "text": "Media Plex Plex service #app Jellyfin Jellyfin service #app Sonarr Sonarr service #app Network Router Router service #app Pi-hole Pi-hole service #app Tools Gitea Gitea service #app Drone Drone service #app Wiki Wiki service #app Notes Notes service #app Admin Backups Backups service #app Logs Logs service #app Status page Status page service #app",
+  "services": 12,
+  "headings": [
+   "Media",
+   "Network",
+   "Tools",
+   "Admin"
+  ],
+  "groups": [
+   {
+    "name": "Media",
+    "title": [
+     76,
+     190.38,
+     359.98,
+     43.19
+    ],
+    "services": [
+     [
+      76,
+      241.56,
+      359.98,
+      85
+     ],
+     [
+      76,
+      326.56,
+      359.98,
+      85
+     ],
+     [
+      76,
+      411.56,
+      359.98,
+      85
+     ]
+    ],
+    "box": [
+     76,
+     190.38,
+     435.98,
+     496.56
+    ],
+    "container": [
+     64,
+     159.19,
+     383.98,
+     451.19
+    ]
+   },
+   {
+    "name": "Network",
+    "title": [
+     459.98,
+     190.38,
+     359.98,
+     43.19
+    ],
+    "services": [
+     [
+      459.98,
+      241.56,
+      359.98,
+      85
+     ],
+     [
+      459.98,
+      326.56,
+      359.98,
+      85
+     ]
+    ],
+    "box": [
+     459.98,
+     190.38,
+     819.97,
+     411.56
+    ],
+    "container": [
+     447.98,
+     159.19,
+     383.98,
+     451.19
+    ]
+   },
+   {
+    "name": "Tools",
+    "title": [
+     843.97,
+     190.38,
+     359.98,
+     60
+    ],
+    "services": [
+     [
+      843.97,
+      258.38,
+      359.98,
+      85
+     ],
+     [
+      843.97,
+      343.38,
+      359.98,
+      85
+     ],
+     [
+      843.97,
+      428.38,
+      359.98,
+      85
+     ],
+     [
+      843.97,
+      513.38,
+      359.98,
+      85
+     ]
+    ],
+    "box": [
+     843.97,
+     190.38,
+     1203.95,
+     598.38
+    ],
+    "container": [
+     831.97,
+     159.19,
+     383.98,
+     451.19
+    ]
+   },
+   {
+    "name": "Admin",
+    "title": [
+     76,
+     641.56,
+     359.98,
+     43.19
+    ],
+    "services": [
+     [
+      76,
+      692.75,
+      359.98,
+      85
+     ],
+     [
+      76,
+      777.75,
+      359.98,
+      85
+     ]
+    ],
+    "box": [
+     76,
+     641.56,
+     435.98,
+     862.75
+    ],
+    "container": [
+     64,
+     610.38,
+     383.98,
+     264.38
+    ]
+   },
+   {
+    "name": null,
+    "title": null,
+    "services": [
+     [
+      459.98,
+      622.38,
+      359.98,
+      85
+     ]
+    ],
+    "box": [
+     459.98,
+     622.38,
+     819.97,
+     707.38
+    ],
+    "container": null
+   }
+  ],
+  "main": [
+   0,
+   152,
+   1280,
+   769.94
+  ],
+  "page": [
+   1280,
+   922
+  ]
+ },
+ "columns/neon/light": {
+  "app": "theme-neon page-default fa-width-auto light",
+  "text": "Media Plex Plex service #app Jellyfin Jellyfin service #app Sonarr Sonarr service #app Network Router Router service #app Pi-hole Pi-hole service #app Tools Gitea Gitea service #app Drone Drone service #app Wiki Wiki service #app Notes Notes service #app Admin Backups Backups service #app Logs Logs service #app Status page Status page service #app",
+  "services": 12,
+  "headings": [
+   "Media",
+   "Network",
+   "Tools",
+   "Admin"
+  ],
+  "groups": [
+   {
+    "name": "Media",
+    "title": [
+     76,
+     218.38,
+     359.98,
+     43.19
+    ],
+    "services": [
+     [
+      76,
+      269.56,
+      359.98,
+      87
+     ],
+     [
+      76,
+      368.56,
+      359.98,
+      87
+     ],
+     [
+      76,
+      467.56,
+      359.98,
+      87
+     ]
+    ],
+    "box": [
+     76,
+     218.38,
+     435.98,
+     554.56
+    ],
+    "container": [
+     64,
+     187.19,
+     383.98,
+     507.19
+    ]
+   },
+   {
+    "name": "Network",
+    "title": [
+     459.98,
+     218.38,
+     359.98,
+     43.19
+    ],
+    "services": [
+     [
+      459.98,
+      269.56,
+      359.98,
+      87
+     ],
+     [
+      459.98,
+      368.56,
+      359.98,
+      87
+     ]
+    ],
+    "box": [
+     459.98,
+     218.38,
+     819.97,
+     455.56
+    ],
+    "container": [
+     447.98,
+     187.19,
+     383.98,
+     507.19
+    ]
+   },
+   {
+    "name": "Tools",
+    "title": [
+     843.97,
+     218.38,
+     359.98,
+     60
+    ],
+    "services": [
+     [
+      843.97,
+      286.38,
+      359.98,
+      87
+     ],
+     [
+      843.97,
+      385.38,
+      359.98,
+      87
+     ],
+     [
+      843.97,
+      484.38,
+      359.98,
+      87
+     ],
+     [
+      843.97,
+      583.38,
+      359.98,
+      87
+     ]
+    ],
+    "box": [
+     843.97,
+     218.38,
+     1203.95,
+     670.38
+    ],
+    "container": [
+     831.97,
+     187.19,
+     383.98,
+     507.19
+    ]
+   },
+   {
+    "name": "Admin",
+    "title": [
+     76,
+     725.56,
+     359.98,
+     43.19
+    ],
+    "services": [
+     [
+      76,
+      776.75,
+      359.98,
+      87
+     ],
+     [
+      76,
+      875.75,
+      359.98,
+      87
+     ]
+    ],
+    "box": [
+     76,
+     725.56,
+     435.98,
+     962.75
+    ],
+    "container": [
+     64,
+     694.38,
+     383.98,
+     292.38
+    ]
+   },
+   {
+    "name": null,
+    "title": null,
+    "services": [
+     [
+      459.98,
+      706.38,
+      359.98,
+      87
+     ]
+    ],
+    "box": [
+     459.98,
+     706.38,
+     819.97,
+     793.38
+    ],
+    "container": null
+   }
+  ],
+  "main": [
+   0,
+   180,
+   1280,
+   853.94
+  ],
+  "page": [
+   1280,
+   1034
+  ]
+ },
+ "columns/neon/dark": {
+  "app": "theme-neon page-default fa-width-auto dark",
+  "text": "Media Plex Plex service #app Jellyfin Jellyfin service #app Sonarr Sonarr service #app Network Router Router service #app Pi-hole Pi-hole service #app Tools Gitea Gitea service #app Drone Drone service #app Wiki Wiki service #app Notes Notes service #app Admin Backups Backups service #app Logs Logs service #app Status page Status page service #app",
+  "services": 12,
+  "headings": [
+   "Media",
+   "Network",
+   "Tools",
+   "Admin"
+  ],
+  "groups": [
+   {
+    "name": "Media",
+    "title": [
+     76,
+     218.38,
+     359.98,
+     43.19
+    ],
+    "services": [
+     [
+      76,
+      269.56,
+      359.98,
+      87
+     ],
+     [
+      76,
+      368.56,
+      359.98,
+      87
+     ],
+     [
+      76,
+      467.56,
+      359.98,
+      87
+     ]
+    ],
+    "box": [
+     76,
+     218.38,
+     435.98,
+     554.56
+    ],
+    "container": [
+     64,
+     187.19,
+     383.98,
+     507.19
+    ]
+   },
+   {
+    "name": "Network",
+    "title": [
+     459.98,
+     218.38,
+     359.98,
+     43.19
+    ],
+    "services": [
+     [
+      459.98,
+      269.56,
+      359.98,
+      87
+     ],
+     [
+      459.98,
+      368.56,
+      359.98,
+      87
+     ]
+    ],
+    "box": [
+     459.98,
+     218.38,
+     819.97,
+     455.56
+    ],
+    "container": [
+     447.98,
+     187.19,
+     383.98,
+     507.19
+    ]
+   },
+   {
+    "name": "Tools",
+    "title": [
+     843.97,
+     218.38,
+     359.98,
+     60
+    ],
+    "services": [
+     [
+      843.97,
+      286.38,
+      359.98,
+      87
+     ],
+     [
+      843.97,
+      385.38,
+      359.98,
+      87
+     ],
+     [
+      843.97,
+      484.38,
+      359.98,
+      87
+     ],
+     [
+      843.97,
+      583.38,
+      359.98,
+      87
+     ]
+    ],
+    "box": [
+     843.97,
+     218.38,
+     1203.95,
+     670.38
+    ],
+    "container": [
+     831.97,
+     187.19,
+     383.98,
+     507.19
+    ]
+   },
+   {
+    "name": "Admin",
+    "title": [
+     76,
+     725.56,
+     359.98,
+     43.19
+    ],
+    "services": [
+     [
+      76,
+      776.75,
+      359.98,
+      87
+     ],
+     [
+      76,
+      875.75,
+      359.98,
+      87
+     ]
+    ],
+    "box": [
+     76,
+     725.56,
+     435.98,
+     962.75
+    ],
+    "container": [
+     64,
+     694.38,
+     383.98,
+     292.38
+    ]
+   },
+   {
+    "name": null,
+    "title": null,
+    "services": [
+     [
+      459.98,
+      706.38,
+      359.98,
+      87
+     ]
+    ],
+    "box": [
+     459.98,
+     706.38,
+     819.97,
+     793.38
+    ],
+    "container": null
+   }
+  ],
+  "main": [
+   0,
+   180,
+   1280,
+   853.94
+  ],
+  "page": [
+   1280,
+   1034
+  ]
+ },
+ "list/default/light": {
+  "app": "theme-default page-default fa-width-auto light",
+  "text": "Media Plex Plex service #app Jellyfin Jellyfin service #app Sonarr Sonarr service #app Network Router Router service #app Pi-hole Pi-hole service #app Tools Gitea Gitea service #app Drone Drone service #app Wiki Wiki service #app Notes Notes service #app Admin Backups Backups service #app Logs Logs service #app Status page Status page service #app",
+  "services": 12,
+  "headings": [
+   "Media",
+   "Network",
+   "Tools",
+   "Admin"
+  ],
+  "groups": [
+   {
+    "name": "Media",
+    "title": [
+     64,
+     178.38,
+     1152,
+     43.19
+    ],
+    "services": [
+     [
+      64,
+      229.56,
+      383.98,
+      109
+     ],
+     [
+      447.98,
+      229.56,
+      383.98,
+      109
+     ],
+     [
+      831.97,
+      229.56,
+      383.98,
+      109
+     ]
+    ],
+    "box": [
+     64,
+     178.38,
+     1216,
+     338.56
+    ],
+    "container": null
+   },
+   {
+    "name": "Network",
+    "title": [
+     64,
+     357.75,
+     1152,
+     43.19
+    ],
+    "services": [
+     [
+      64,
+      408.94,
+      383.98,
+      109
+     ],
+     [
+      447.98,
+      408.94,
+      383.98,
+      109
+     ]
+    ],
+    "box": [
+     64,
+     357.75,
+     1216,
+     517.94
+    ],
+    "container": null
+   },
+   {
+    "name": "Tools",
+    "title": [
+     64,
+     537.13,
+     1152,
+     60
+    ],
+    "services": [
+     [
+      64,
+      605.13,
+      383.98,
+      109
+     ],
+     [
+      447.98,
+      605.13,
+      383.98,
+      109
+     ],
+     [
+      831.97,
+      605.13,
+      383.98,
+      109
+     ],
+     [
+      64,
+      714.13,
+      383.98,
+      109
+     ]
+    ],
+    "box": [
+     64,
+     537.13,
+     1216,
+     823.13
+    ],
+    "container": null
+   },
+   {
+    "name": "Admin",
+    "title": [
+     64,
+     842.31,
+     1152,
+     43.19
+    ],
+    "services": [
+     [
+      64,
+      893.5,
+      383.98,
+      109
+     ],
+     [
+      447.98,
+      893.5,
+      383.98,
+      109
+     ]
+    ],
+    "box": [
+     64,
+     842.31,
+     1216,
+     1002.5
+    ],
+    "container": null
+   },
+   {
+    "name": null,
+    "title": null,
+    "services": [
+     [
+      831.97,
+      893.5,
+      383.98,
+      109
+     ]
+    ],
+    "box": [
+     831.97,
+     893.5,
+     1215.95,
+     1002.5
+    ],
+    "container": null
+   }
+  ],
+  "main": [
+   0,
+   152,
+   1280,
+   897.69
+  ],
+  "page": [
+   1280,
+   1050
+  ]
+ },
+ "list/search \"o\"": {
+  "app": "theme-default page-default fa-width-auto light",
+  "text": "o Sonarr Sonarr service #app Router Router service #app Pi-hole Pi-hole service #app Drone Drone service #app Notes Notes service #app Logs Logs service #app",
+  "services": 6,
+  "headings": [
+   "o"
+  ],
+  "groups": [
+   {
+    "name": "Media",
+    "title": null,
+    "services": [
+     null,
+     null,
+     [
+      64,
+      229.56,
+      383.98,
+      109
+     ]
+    ],
+    "box": [
+     64,
+     229.56,
+     447.98,
+     338.56
+    ],
+    "container": null
+   },
+   {
+    "name": "Network",
+    "title": null,
+    "services": [
+     [
+      447.98,
+      229.56,
+      383.98,
+      109
+     ],
+     [
+      831.97,
+      229.56,
+      383.98,
+      109
+     ]
+    ],
+    "box": [
+     447.98,
+     229.56,
+     1215.95,
+     338.56
+    ],
+    "container": null
+   },
+   {
+    "name": "Tools",
+    "title": null,
+    "services": [
+     null,
+     [
+      64,
+      338.56,
+      383.98,
+      109
+     ],
+     null,
+     [
+      447.98,
+      338.56,
+      383.98,
+      109
+     ]
+    ],
+    "box": [
+     64,
+     338.56,
+     831.97,
+     447.56
+    ],
+    "container": null
+   },
+   {
+    "name": "Admin",
+    "title": null,
+    "services": [
+     null,
+     [
+      831.97,
+      338.56,
+      383.98,
+      109
+     ]
+    ],
+    "box": [
+     831.97,
+     338.56,
+     1215.95,
+     447.56
+    ],
+    "container": null
+   },
+   {
+    "name": null,
+    "title": null,
+    "services": [
+     null
+    ],
+    "box": null,
+    "container": null
+   }
+  ],
+  "main": [
+   0,
+   152,
+   1280,
+   342.75
+  ],
+  "page": [
+   1280,
+   900
+  ]
+ },
+ "list/default/dark": {
+  "app": "theme-default page-default fa-width-auto dark",
+  "text": "Media Plex Plex service #app Jellyfin Jellyfin service #app Sonarr Sonarr service #app Network Router Router service #app Pi-hole Pi-hole service #app Tools Gitea Gitea service #app Drone Drone service #app Wiki Wiki service #app Notes Notes service #app Admin Backups Backups service #app Logs Logs service #app Status page Status page service #app",
+  "services": 12,
+  "headings": [
+   "Media",
+   "Network",
+   "Tools",
+   "Admin"
+  ],
+  "groups": [
+   {
+    "name": "Media",
+    "title": [
+     64,
+     178.38,
+     1152,
+     43.19
+    ],
+    "services": [
+     [
+      64,
+      229.56,
+      383.98,
+      109
+     ],
+     [
+      447.98,
+      229.56,
+      383.98,
+      109
+     ],
+     [
+      831.97,
+      229.56,
+      383.98,
+      109
+     ]
+    ],
+    "box": [
+     64,
+     178.38,
+     1216,
+     338.56
+    ],
+    "container": null
+   },
+   {
+    "name": "Network",
+    "title": [
+     64,
+     357.75,
+     1152,
+     43.19
+    ],
+    "services": [
+     [
+      64,
+      408.94,
+      383.98,
+      109
+     ],
+     [
+      447.98,
+      408.94,
+      383.98,
+      109
+     ]
+    ],
+    "box": [
+     64,
+     357.75,
+     1216,
+     517.94
+    ],
+    "container": null
+   },
+   {
+    "name": "Tools",
+    "title": [
+     64,
+     537.13,
+     1152,
+     60
+    ],
+    "services": [
+     [
+      64,
+      605.13,
+      383.98,
+      109
+     ],
+     [
+      447.98,
+      605.13,
+      383.98,
+      109
+     ],
+     [
+      831.97,
+      605.13,
+      383.98,
+      109
+     ],
+     [
+      64,
+      714.13,
+      383.98,
+      109
+     ]
+    ],
+    "box": [
+     64,
+     537.13,
+     1216,
+     823.13
+    ],
+    "container": null
+   },
+   {
+    "name": "Admin",
+    "title": [
+     64,
+     842.31,
+     1152,
+     43.19
+    ],
+    "services": [
+     [
+      64,
+      893.5,
+      383.98,
+      109
+     ],
+     [
+      447.98,
+      893.5,
+      383.98,
+      109
+     ]
+    ],
+    "box": [
+     64,
+     842.31,
+     1216,
+     1002.5
+    ],
+    "container": null
+   },
+   {
+    "name": null,
+    "title": null,
+    "services": [
+     [
+      831.97,
+      893.5,
+      383.98,
+      109
+     ]
+    ],
+    "box": [
+     831.97,
+     893.5,
+     1215.95,
+     1002.5
+    ],
+    "container": null
+   }
+  ],
+  "main": [
+   0,
+   152,
+   1280,
+   897.69
+  ],
+  "page": [
+   1280,
+   1050
+  ]
+ },
+ "list/walkxcode/light": {
+  "app": "theme-walkxcode page-default fa-width-auto light",
+  "text": "Media Plex Plex service #app Jellyfin Jellyfin service #app Sonarr Sonarr service #app Network Router Router service #app Pi-hole Pi-hole service #app Tools Gitea Gitea service #app Drone Drone service #app Wiki Wiki service #app Notes Notes service #app Admin Backups Backups service #app Logs Logs service #app Status page Status page service #app",
+  "services": 12,
+  "headings": [
+   "Media",
+   "Network",
+   "Tools",
+   "Admin"
+  ],
+  "groups": [
+   {
+    "name": "Media",
+    "title": [
+     64,
+     178.38,
+     1152,
+     43.19
+    ],
+    "services": [
+     [
+      64,
+      229.56,
+      383.98,
+      109
+     ],
+     [
+      447.98,
+      229.56,
+      383.98,
+      109
+     ],
+     [
+      831.97,
+      229.56,
+      383.98,
+      109
+     ]
+    ],
+    "box": [
+     64,
+     178.38,
+     1216,
+     338.56
+    ],
+    "container": null
+   },
+   {
+    "name": "Network",
+    "title": [
+     64,
+     357.75,
+     1152,
+     43.19
+    ],
+    "services": [
+     [
+      64,
+      408.94,
+      383.98,
+      109
+     ],
+     [
+      447.98,
+      408.94,
+      383.98,
+      109
+     ]
+    ],
+    "box": [
+     64,
+     357.75,
+     1216,
+     517.94
+    ],
+    "container": null
+   },
+   {
+    "name": "Tools",
+    "title": [
+     64,
+     537.13,
+     1152,
+     60
+    ],
+    "services": [
+     [
+      64,
+      605.13,
+      383.98,
+      109
+     ],
+     [
+      447.98,
+      605.13,
+      383.98,
+      109
+     ],
+     [
+      831.97,
+      605.13,
+      383.98,
+      109
+     ],
+     [
+      64,
+      714.13,
+      383.98,
+      109
+     ]
+    ],
+    "box": [
+     64,
+     537.13,
+     1216,
+     823.13
+    ],
+    "container": null
+   },
+   {
+    "name": "Admin",
+    "title": [
+     64,
+     842.31,
+     1152,
+     43.19
+    ],
+    "services": [
+     [
+      64,
+      893.5,
+      383.98,
+      109
+     ],
+     [
+      447.98,
+      893.5,
+      383.98,
+      109
+     ]
+    ],
+    "box": [
+     64,
+     842.31,
+     1216,
+     1002.5
+    ],
+    "container": null
+   },
+   {
+    "name": null,
+    "title": null,
+    "services": [
+     [
+      831.97,
+      893.5,
+      383.98,
+      109
+     ]
+    ],
+    "box": [
+     831.97,
+     893.5,
+     1215.95,
+     1002.5
+    ],
+    "container": null
+   }
+  ],
+  "main": [
+   0,
+   152,
+   1280,
+   897.69
+  ],
+  "page": [
+   1280,
+   1050
+  ]
+ },
+ "list/walkxcode/dark": {
+  "app": "theme-walkxcode page-default fa-width-auto dark",
+  "text": "Media Plex Plex service #app Jellyfin Jellyfin service #app Sonarr Sonarr service #app Network Router Router service #app Pi-hole Pi-hole service #app Tools Gitea Gitea service #app Drone Drone service #app Wiki Wiki service #app Notes Notes service #app Admin Backups Backups service #app Logs Logs service #app Status page Status page service #app",
+  "services": 12,
+  "headings": [
+   "Media",
+   "Network",
+   "Tools",
+   "Admin"
+  ],
+  "groups": [
+   {
+    "name": "Media",
+    "title": [
+     64,
+     178.38,
+     1152,
+     43.19
+    ],
+    "services": [
+     [
+      64,
+      229.56,
+      383.98,
+      109
+     ],
+     [
+      447.98,
+      229.56,
+      383.98,
+      109
+     ],
+     [
+      831.97,
+      229.56,
+      383.98,
+      109
+     ]
+    ],
+    "box": [
+     64,
+     178.38,
+     1216,
+     338.56
+    ],
+    "container": null
+   },
+   {
+    "name": "Network",
+    "title": [
+     64,
+     357.75,
+     1152,
+     43.19
+    ],
+    "services": [
+     [
+      64,
+      408.94,
+      383.98,
+      109
+     ],
+     [
+      447.98,
+      408.94,
+      383.98,
+      109
+     ]
+    ],
+    "box": [
+     64,
+     357.75,
+     1216,
+     517.94
+    ],
+    "container": null
+   },
+   {
+    "name": "Tools",
+    "title": [
+     64,
+     537.13,
+     1152,
+     60
+    ],
+    "services": [
+     [
+      64,
+      605.13,
+      383.98,
+      109
+     ],
+     [
+      447.98,
+      605.13,
+      383.98,
+      109
+     ],
+     [
+      831.97,
+      605.13,
+      383.98,
+      109
+     ],
+     [
+      64,
+      714.13,
+      383.98,
+      109
+     ]
+    ],
+    "box": [
+     64,
+     537.13,
+     1216,
+     823.13
+    ],
+    "container": null
+   },
+   {
+    "name": "Admin",
+    "title": [
+     64,
+     842.31,
+     1152,
+     43.19
+    ],
+    "services": [
+     [
+      64,
+      893.5,
+      383.98,
+      109
+     ],
+     [
+      447.98,
+      893.5,
+      383.98,
+      109
+     ]
+    ],
+    "box": [
+     64,
+     842.31,
+     1216,
+     1002.5
+    ],
+    "container": null
+   },
+   {
+    "name": null,
+    "title": null,
+    "services": [
+     [
+      831.97,
+      893.5,
+      383.98,
+      109
+     ]
+    ],
+    "box": [
+     831.97,
+     893.5,
+     1215.95,
+     1002.5
+    ],
+    "container": null
+   }
+  ],
+  "main": [
+   0,
+   152,
+   1280,
+   897.69
+  ],
+  "page": [
+   1280,
+   1050
+  ]
+ },
+ "list/neon/light": {
+  "app": "theme-neon page-default fa-width-auto light",
+  "text": "Media Plex Plex service #app Jellyfin Jellyfin service #app Sonarr Sonarr service #app Network Router Router service #app Pi-hole Pi-hole service #app Tools Gitea Gitea service #app Drone Drone service #app Wiki Wiki service #app Notes Notes service #app Admin Backups Backups service #app Logs Logs service #app Status page Status page service #app",
+  "services": 12,
+  "headings": [
+   "Media",
+   "Network",
+   "Tools",
+   "Admin"
+  ],
+  "groups": [
+   {
+    "name": "Media",
+    "title": [
+     64,
+     206.38,
+     1152,
+     43.19
+    ],
+    "services": [
+     [
+      64,
+      257.56,
+      383.98,
+      111
+     ],
+     [
+      447.98,
+      257.56,
+      383.98,
+      111
+     ],
+     [
+      831.97,
+      257.56,
+      383.98,
+      111
+     ]
+    ],
+    "box": [
+     64,
+     206.38,
+     1216,
+     368.56
+    ],
+    "container": null
+   },
+   {
+    "name": "Network",
+    "title": [
+     64,
+     387.75,
+     1152,
+     43.19
+    ],
+    "services": [
+     [
+      64,
+      438.94,
+      383.98,
+      111
+     ],
+     [
+      447.98,
+      438.94,
+      383.98,
+      111
+     ]
+    ],
+    "box": [
+     64,
+     387.75,
+     1216,
+     549.94
+    ],
+    "container": null
+   },
+   {
+    "name": "Tools",
+    "title": [
+     64,
+     569.13,
+     1152,
+     60
+    ],
+    "services": [
+     [
+      64,
+      637.13,
+      383.98,
+      111
+     ],
+     [
+      447.98,
+      637.13,
+      383.98,
+      111
+     ],
+     [
+      831.97,
+      637.13,
+      383.98,
+      111
+     ],
+     [
+      64,
+      748.13,
+      383.98,
+      111
+     ]
+    ],
+    "box": [
+     64,
+     569.13,
+     1216,
+     859.13
+    ],
+    "container": null
+   },
+   {
+    "name": "Admin",
+    "title": [
+     64,
+     878.31,
+     1152,
+     43.19
+    ],
+    "services": [
+     [
+      64,
+      929.5,
+      383.98,
+      111
+     ],
+     [
+      447.98,
+      929.5,
+      383.98,
+      111
+     ]
+    ],
+    "box": [
+     64,
+     878.31,
+     1216,
+     1040.5
+    ],
+    "container": null
+   },
+   {
+    "name": null,
+    "title": null,
+    "services": [
+     [
+      831.97,
+      929.5,
+      383.98,
+      111
+     ]
+    ],
+    "box": [
+     831.97,
+     929.5,
+     1215.95,
+     1040.5
+    ],
+    "container": null
+   }
+  ],
+  "main": [
+   0,
+   180,
+   1280,
+   907.69
+  ],
+  "page": [
+   1280,
+   1088
+  ]
+ },
+ "list/neon/dark": {
+  "app": "theme-neon page-default fa-width-auto dark",
+  "text": "Media Plex Plex service #app Jellyfin Jellyfin service #app Sonarr Sonarr service #app Network Router Router service #app Pi-hole Pi-hole service #app Tools Gitea Gitea service #app Drone Drone service #app Wiki Wiki service #app Notes Notes service #app Admin Backups Backups service #app Logs Logs service #app Status page Status page service #app",
+  "services": 12,
+  "headings": [
+   "Media",
+   "Network",
+   "Tools",
+   "Admin"
+  ],
+  "groups": [
+   {
+    "name": "Media",
+    "title": [
+     64,
+     206.38,
+     1152,
+     43.19
+    ],
+    "services": [
+     [
+      64,
+      257.56,
+      383.98,
+      111
+     ],
+     [
+      447.98,
+      257.56,
+      383.98,
+      111
+     ],
+     [
+      831.97,
+      257.56,
+      383.98,
+      111
+     ]
+    ],
+    "box": [
+     64,
+     206.38,
+     1216,
+     368.56
+    ],
+    "container": null
+   },
+   {
+    "name": "Network",
+    "title": [
+     64,
+     387.75,
+     1152,
+     43.19
+    ],
+    "services": [
+     [
+      64,
+      438.94,
+      383.98,
+      111
+     ],
+     [
+      447.98,
+      438.94,
+      383.98,
+      111
+     ]
+    ],
+    "box": [
+     64,
+     387.75,
+     1216,
+     549.94
+    ],
+    "container": null
+   },
+   {
+    "name": "Tools",
+    "title": [
+     64,
+     569.13,
+     1152,
+     60
+    ],
+    "services": [
+     [
+      64,
+      637.13,
+      383.98,
+      111
+     ],
+     [
+      447.98,
+      637.13,
+      383.98,
+      111
+     ],
+     [
+      831.97,
+      637.13,
+      383.98,
+      111
+     ],
+     [
+      64,
+      748.13,
+      383.98,
+      111
+     ]
+    ],
+    "box": [
+     64,
+     569.13,
+     1216,
+     859.13
+    ],
+    "container": null
+   },
+   {
+    "name": "Admin",
+    "title": [
+     64,
+     878.31,
+     1152,
+     43.19
+    ],
+    "services": [
+     [
+      64,
+      929.5,
+      383.98,
+      111
+     ],
+     [
+      447.98,
+      929.5,
+      383.98,
+      111
+     ]
+    ],
+    "box": [
+     64,
+     878.31,
+     1216,
+     1040.5
+    ],
+    "container": null
+   },
+   {
+    "name": null,
+    "title": null,
+    "services": [
+     [
+      831.97,
+      929.5,
+      383.98,
+      111
+     ]
+    ],
+    "box": [
+     831.97,
+     929.5,
+     1215.95,
+     1040.5
+    ],
+    "container": null
+   }
+  ],
+  "main": [
+   0,
+   180,
+   1280,
+   907.69
+  ],
+  "page": [
+   1280,
+   1088
+  ]
+ }
+}

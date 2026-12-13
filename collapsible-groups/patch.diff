@@ -1,0 +1,187 @@
+diff --git a/.schema/config-schema.json b/.schema/config-schema.json
+index e3a29c76e7d6d008a645e6e908e70da014206872..eb23714e996c19634af69d948a8cd6e3d773c75a 100644
+--- a/.schema/config-schema.json
++++ b/.schema/config-schema.json
+@@ -261,6 +261,10 @@
+           "type": "string",
+           "description": "Optional css class to add on the service group. Example 'highlight-purple'"
+         },
++        "collapsed": {
++          "type": "boolean",
++          "description": "Start the group collapsed (click its title to expand it; the choice is remembered in the browser)"
++        },
+         "items": {
+           "type": "array",
+           "items": {
+diff --git a/docs/configuration.md b/docs/configuration.md
+index 3c71c5f5959a7be09434b1ddbfb7fb30a4a55d76..80989ca503774aa3b751768ed7d87554a35394bb 100644
+--- a/docs/configuration.md
++++ b/docs/configuration.md
+@@ -152,6 +152,7 @@ services:
+     # A path to an image can also be provided. Note that icon take precedence if both icon and logo are set.
+     # logo: "path/to/logo"
+     # class: "highlight-purple" # Optional css class to add on the service group. 
++    # collapsed: true # Optional, start this group collapsed. Click a group title to collapse or expand it; the browser remembers it.
+     items:
+       - name: "Awesome app"
+         logo: "assets/tools/sample.png"
+diff --git a/src/App.vue b/src/App.vue
+index 80951a97897480d3bee55cdca83878a9ab92052a..14106a501cdf6c3c64e8d192c6e41a133e2919e1 100644
+--- a/src/App.vue
++++ b/src/App.vue
+@@ -85,6 +85,7 @@
+               :proxy="config.proxy"
+               :columns="config.columns"
+               :group-index="groupIndex"
++              :collapse-key="filter ? null : `${currentPage}:${group.name}`"
+             />
+           </div>
+         </div>
+diff --git a/src/assets/components/base.scss b/src/assets/components/base.scss
+index b15486847b9eb62fab174d3f42fde9ff97a94588..735516b928fe10e50913c3cf742d24376829b9d9 100644
+--- a/src/assets/components/base.scss
++++ b/src/assets/components/base.scss
+@@ -681,4 +681,15 @@
+     float: left;
+     margin-inline-end: 0.5rem;
+   }
++
++  .group-title[role="button"] {
++    cursor: pointer;
++  }
++
++  .group-collapsed {
++    margin-inline-start: 0.5rem;
++    font-size: 0.7em;
++    opacity: 0.6;
++    vertical-align: middle;
++  }
+ }
+diff --git a/src/components/GroupHeader.vue b/src/components/GroupHeader.vue
+index 270ecea273a9ec7e0c3f08e9983582a8249d094c..0c963496706e1be6fec5020aaf3106f1aa3e8ee7 100644
+--- a/src/components/GroupHeader.vue
++++ b/src/components/GroupHeader.vue
+@@ -7,6 +7,11 @@
+       </figure>
+     </div>
+     {{ group.name }}
++    <i
++      v-if="collapsed"
++      class="fas fa-chevron-right group-collapsed"
++      aria-hidden="true"
++    ></i>
+   </h2>
+ </template>
+ 
+@@ -18,6 +23,7 @@ export default {
+       type: Object,
+       required: true,
+     },
++    collapsed: Boolean,
+   },
+ };
+ </script>
+diff --git a/src/components/ServiceGroup.vue b/src/components/ServiceGroup.vue
+index 2e9493dcf7d5406d75ec6f8ea59c4fa98388a4d7..af807f1e4524a58cdcb16d41ecfd75c8330e1137 100644
+--- a/src/components/ServiceGroup.vue
++++ b/src/components/ServiceGroup.vue
+@@ -1,9 +1,19 @@
+ <template>
+   <!-- Vertical layout: Group container wrapper -->
+   <div v-if="isVertical" :class="['column', columnClass]">
+-    <GroupHeader v-if="group.name" :group="group" class="group-title" />
++    <GroupHeader
++      v-if="group.name"
++      :group="group"
++      class="group-title"
++      :collapsed="isCollapsed"
++      v-bind="toggleAttrs"
++      @click="toggle"
++      @keydown.enter.prevent="toggle"
++      @keydown.space.prevent="toggle"
++    />
+     <Service
+       v-for="(item, index) in group.items"
++      v-show="!isCollapsed"
+       :key="`srv-${groupIndex}-${index}-${item.name || item.type}`"
+       :item="item"
+       :proxy="proxy"
+@@ -18,9 +28,15 @@
+       :key="`header-${groupIndex}`"
+       :group="group"
+       class="column is-full group-title"
++      :collapsed="isCollapsed"
++      v-bind="toggleAttrs"
++      @click="toggle"
++      @keydown.enter.prevent="toggle"
++      @keydown.space.prevent="toggle"
+     />
+     <Service
+       v-for="(item, index) in group.items"
++      v-show="!isCollapsed"
+       :key="`srv-${groupIndex}-${index}-${item.name || item.type}`"
+       :item="item"
+       :proxy="proxy"
+@@ -39,7 +55,27 @@ export default {
+     Service,
+     GroupHeader,
+   },
++  data() {
++    return { collapsed: false };
++  },
+   computed: {
++    storageKey() {
++      return this.group.name && this.collapseKey
++        ? `collapsed-group:${this.collapseKey}`
++        : null;
++    },
++    isCollapsed() {
++      return !!this.storageKey && this.collapsed;
++    },
++    toggleAttrs() {
++      return this.storageKey
++        ? {
++            role: "button",
++            tabindex: 0,
++            "aria-expanded": String(!this.collapsed),
++          }
++        : {};
++    },
+     columnClass() {
+       const n = Number(this.columns);
+       return Number.isInteger(n) && n > 0 && 12 % n === 0
+@@ -68,6 +104,34 @@ export default {
+       type: Number,
+       required: true,
+     },
++    collapseKey: {
++      type: String,
++      default: null,
++    },
++  },
++  watch: {
++    storageKey: "restore",
++    "group.collapsed": "restore",
++  },
++  created() {
++    this.restore();
++  },
++  methods: {
++    restore() {
++      const saved = this.storageKey && localStorage.getItem(this.storageKey);
++      this.collapsed = saved
++        ? JSON.parse(saved)
++        : this.group.collapsed === true;
++    },
++    toggle() {
++      if (!this.storageKey) return;
++      this.collapsed = !this.collapsed;
++      if (this.collapsed === (this.group.collapsed === true)) {
++        localStorage.removeItem(this.storageKey);
++      } else {
++        localStorage.setItem(this.storageKey, this.collapsed);
++      }
++    },
+   },
+ };
+ </script>
