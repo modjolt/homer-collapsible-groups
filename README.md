@@ -11,6 +11,8 @@
 
 Click a group's title to collapse or expand its services in the [Homer](https://github.com/homer-dashboard/homer) dashboard **v26.12.1**, remembered per group; `collapsed: true` in `config.yml` starts a group collapsed.
 
+**Asked for in** [homer #161](https://github.com/homer-dashboard/homer/issues/161) ([our answer](https://github.com/homer-dashboard/homer/issues/161#issuecomment-7654325817)).
+
 ## Install
 
 **1.** Once, in Claude Code:
