@@ -5,7 +5,7 @@
 
 **Official ModJolt mod.** Not endorsed by the Homer project.
 
-**Runs on macOS.** Its checks need a browser, so they do not run on a Mac: ModJolt adds the mod and marks it NOT CHECKED ON THIS MAC. It also runs on Linux. The checks ran in a Debian virtual machine, not on hardware.
+**Runs on macOS.** Its checks need a browser, so they do not run on a Mac: ModJolt adds the mod and marks it NOT CHECKED ON THIS MAC. It also runs on Linux. Checked on Debian, in a virtual machine.
 
 ![Homer with the Network group collapsed](images/after-network-collapsed.png)
 
@@ -40,7 +40,7 @@ Click (or Tab + Enter) on a group title to collapse or expand it, in the columns
 | | Application runtime | Check record |
 |---|---|---|
 | macOS | Native. Installed, built and the feature tried on a Mac, 2026-12-15, with ModJolt 0.4.0-rc.6. | Its checks need a browser and do not run on a Mac when you add the mod. See Linux. |
-| Linux | The app runs on Linux. | Debian 13 virtual machine, not hardware. Date not recorded. Code: Homer v26.12.1, mod tree `f7a3c0ec64f20cc1122fe10a863112a468dfe598`. Evidence: `collapsible-groups/images/after-network-collapsed.png` in that tree. Checks: `groups-collapse` and `stock-look-unchanged`. |
+| Linux | The app runs on Linux. | Debian 13 virtual machine. Code: Homer v26.12.1, mod tree `f7a3c0ec64f20cc1122fe10a863112a468dfe598`. Evidence: `collapsible-groups/images/after-network-collapsed.png` in that tree. Checks: `groups-collapse` and `stock-look-unchanged`. |
 
 Checked with Node.js 22. pnpm: on macOS use pnpm 10 or 11 (pnpm 12 cannot install isolated). Builds the app before its checks.
 
