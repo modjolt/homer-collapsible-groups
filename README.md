@@ -5,8 +5,6 @@
 
 **Official ModJolt mod.** Not endorsed by the Homer project.
 
-**Runs on macOS.** Its checks need a browser, so they do not run on a Mac: ModJolt adds the mod and marks it NOT CHECKED ON THIS MAC. It also runs on Linux. Checked on Debian, in a virtual machine.
-
 ![Homer with the Network group collapsed](images/after-network-collapsed.png)
 
 Click a group's title to collapse or expand its services in the [Homer](https://github.com/homer-dashboard/homer) dashboard **v26.12.1**, remembered per group; `collapsed: true` in `config.yml` starts a group collapsed.
@@ -14,6 +12,8 @@ Click a group's title to collapse or expand its services in the [Homer](https://
 **Asked for in** [homer #161](https://github.com/homer-dashboard/homer/issues/161) ([our answer](https://github.com/homer-dashboard/homer/issues/161#issuecomment-7654325817)).
 
 ## Install
+
+**Runs on macOS.** Its checks need a browser, so they do not run on a Mac: ModJolt adds the mod and marks it NOT CHECKED ON THIS MAC. It also runs on Linux. Checked on Debian, in a virtual machine.
 
 **1.** Once, in Claude Code:
 
